@@ -20,17 +20,17 @@ dependencies = []
 # Conan for the recipe in sdk/cpp/conan
 dev = [
     "actionlint-py==1.7.12.25",
-    "basedpyright==1.40.2",
-    "clang-format==23.1.5",
-    "clang-tidy==23.1.4",
-    "conan==2.34.0",
-    "ruff==0.17.5",
+    "basedpyright==1.40.3",
+    "clang-format==23.1.8",
+    "clang-tidy==23.1.8",
+    "conan==2.36.0",
+    "ruff==0.17.8",
 ]
 # What tools/trace_augment.py needs and nothing else does (experimental, measure/doc/perfetto.md): Perfetto's own Python package,
 # which reads a trace through Perfetto's trace processor (a native program it downloads on first use) and writes one with
 # protobuf. Not part of `uv sync`: `uv run --group trace tools/trace_augment.py ...`, and CI syncs with it to check and test the script
 trace = [
-    "perfetto==0.59.1",
+    "perfetto==0.60.0",
     "protobuf>=6.31.1",
 ]
 
